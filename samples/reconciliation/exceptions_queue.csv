@@ -1,0 +1,12 @@
+line_id,date,amount,payer_name,memo,status,rule,invoice_ids,candidates,note
+BL0098,2026-11-23,2074.89,Skatteverket,Skatteaterbaering,exception,payer,,,payer not recognised: Skatteverket
+BL0099,2026-11-23,4294.47,Skatteverket,Skatteaterbaering,exception,payer,,,payer not recognised: Skatteverket
+BL0102,2026-11-23,4772.81,Insurance Refund Co,Claim 55821,exception,payer,,,payer not recognised: Insurance Refund Co
+BL0065,2026-11-25,16810.28,KWHAI ANALYTICS,PAYMENT,exception,payer name+invoice combination,,INV-10028;INV-10030;INV-10056 | INV-10030;INV-10056;INV-10118,ambiguous (2 invoice combinations sum to 16810.28); no LLM configured
+BL0093,2026-11-26,825.83,Unknown sender,TRANSFER,exception,payer,,,payer not recognised: Unknown sender
+BL0095,2026-11-27,774.04,Insurance Refund Co,Claim 55821,exception,payer,,,payer not recognised: Insurance Refund Co
+BL0094,2026-11-28,8961.20,Stripe Payments Europe,STRIPE PAYOUT,exception,payer,,,payer not recognised: Stripe Payments Europe
+BL0097,2026-11-30,2835.70,Bank interest,INTEREST Q4,exception,payer,,,payer not recognised: Bank interest
+BL0096,2026-12-01,1873.28,Insurance Refund Co,Claim 55821,exception,payer,,,payer not recognised: Insurance Refund Co
+BL0100,2026-12-01,2816.87,Bank interest,INTEREST Q4,exception,payer,,,payer not recognised: Bank interest
+BL0101,2026-12-01,7230.71,Bank interest,INTEREST Q4,exception,payer,,,payer not recognised: Bank interest

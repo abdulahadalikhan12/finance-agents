@@ -1,0 +1,36 @@
+{
+  "as_of": "2026-12-01",
+  "open_invoices": 111,
+  "customers_by_segment": {
+    "reliable": 13,
+    "at_risk": 14,
+    "slow": 11,
+    "new": 2
+  },
+  "proposed_action": {
+    "call_task": 17,
+    "hold_dispute": 6,
+    "gentle_reminder": 20,
+    "no_action": 19,
+    "firm_reminder": 47,
+    "escalate": 2
+  },
+  "final_action": {
+    "call_task": 34,
+    "hold_dispute": 6,
+    "gentle_reminder": 17,
+    "no_action": 19,
+    "deferred_cooldown": 5,
+    "firm_reminder": 28,
+    "escalate": 2
+  },
+  "customer_touches": {
+    "email": 20,
+    "call": 12
+  },
+  "emails_drafted": 20,
+  "email_source": {
+    "template": 20
+  },
+  "guardrail_violations": 0
+}

@@ -1,0 +1,21 @@
+{
+  "bank_lines": 102,
+  "auto_matched": 91,
+  "full_matches": 70,
+  "partial_payments": 21,
+  "exceptions": 11,
+  "match_rate": 0.892,
+  "by_rule": {
+    "reference+amount": 46,
+    "reference, partial amount": 21,
+    "payer name+amount": 18,
+    "payer name+invoice combination": 6
+  },
+  "exception_reasons": {
+    "payer not recognised": 10,
+    "ambiguous": 1
+  },
+  "auto_matches_correct": 91,
+  "auto_matches_wrong": 0,
+  "exceptions_that_are_not_customer_payments": 10
+}
