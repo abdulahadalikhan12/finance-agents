@@ -19,7 +19,7 @@ python generate_data.py            # 40 customers, 200 invoices, ~100 bank lines
 python run_demo.py                 # writes samples/
 ```
 
-`python -m pytest` runs the tests (23, all passing). No API key needed. To use an LLM, set
+`python -m pytest` runs the tests. No API key needed. To use an LLM, set
 `OPENAI_API_KEY`, `MODEL` and, for non-OpenAI providers, `OPENAI_BASE_URL` (any OpenAI-compatible endpoint).
 
 ## What happened on the sample run (offline, seed 7)
@@ -115,5 +115,9 @@ run_demo.py                reconcile, then chase what is still open
 samples/                   outputs from the run above
 tests/                     guardrail and matching edge cases
 ```
+
+## Business-verification evidence example
+
+Run `python evidence_review.py samples/business-evidence.json` to check three synthetic cases. The script checks whether a claimed legal name and registration ID cite matching observations for the same entity and field. Conflicting evidence goes to a reviewer even when the claim cites a matching source. The output includes the conflicting observation IDs so a reviewer can trace the discrepancy. It checks consistency of supplied observations only. Source authenticity, regulatory decisions, and document extraction remain outside the example.
 
 Built by Abdul Ahad Ali Khan - github.com/abdulahadalikhan12

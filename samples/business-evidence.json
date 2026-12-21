@@ -1,0 +1,39 @@
+[
+  {
+    "case_id": "supported",
+    "entity_id": "sample-a",
+    "claims": [
+      {"field": "legal_name", "value": "Sample Bearings Ltd", "evidence_ids": ["extract-a-name"]},
+      {"field": "registration_id", "value": "DEMO-101", "evidence_ids": ["extract-a-id"]}
+    ],
+    "sources": [
+      {"id": "extract-a-name", "entity_id": "sample-a", "field": "legal_name", "value": "Sample Bearings Ltd"},
+      {"id": "extract-a-id", "entity_id": "sample-a", "field": "registration_id", "value": "DEMO-101"}
+    ]
+  },
+  {
+    "case_id": "wrong-entity",
+    "entity_id": "sample-b",
+    "claims": [
+      {"field": "legal_name", "value": "Sample Transport Ltd", "evidence_ids": ["extract-b-name"]},
+      {"field": "registration_id", "value": "DEMO-101", "evidence_ids": ["extract-a-id"]}
+    ],
+    "sources": [
+      {"id": "extract-b-name", "entity_id": "sample-b", "field": "legal_name", "value": "Sample Transport Ltd"},
+      {"id": "extract-a-id", "entity_id": "sample-a", "field": "registration_id", "value": "DEMO-101"}
+    ]
+  },
+  {
+    "case_id": "conflicting-registration",
+    "entity_id": "sample-c",
+    "claims": [
+      {"field": "legal_name", "value": "Sample Tools Ltd", "evidence_ids": ["extract-c-name"]},
+      {"field": "registration_id", "value": "DEMO-303", "evidence_ids": ["extract-c-id"]}
+    ],
+    "sources": [
+      {"id": "extract-c-name", "entity_id": "sample-c", "field": "legal_name", "value": "  SAMPLE Tools Ltd "},
+      {"id": "extract-c-id", "entity_id": "sample-c", "field": "registration_id", "value": "DEMO-303"},
+      {"id": "document-c-id", "entity_id": "sample-c", "field": "registration_id", "value": "DEMO-330"}
+    ]
+  }
+]
