@@ -120,4 +120,8 @@ tests/                     guardrail and matching edge cases
 
 Run `python evidence_review.py samples/business-evidence.json` to check three synthetic cases. The script checks whether a claimed legal name and registration ID cite matching observations for the same entity and field. Conflicting evidence goes to a reviewer even when the claim cites a matching source. The output includes the conflicting observation IDs so a reviewer can trace the discrepancy. It checks consistency of supplied observations only. Source authenticity, regulatory decisions, and document extraction remain outside the example.
 
+## Independent reconciliation grader
+
+After generating the ledger and running the demo, run `python -m reconciliation.grade data/bank_truth.csv samples/reconciliation/matches.csv`. The grader reads the answer key separately from the candidate's CSV and calculates exact invoice-set matches itself. It rejects incorrect or unknown matches and repeated IDs, and requires a configurable fraction of real payments to be matched. Omitted lines count as abstentions and do not improve coverage. Exit codes are 0 for a pass, 1 for a failing score, and 2 for an invalid input file. The public fixtures use synthetic data. In a real benchmark, the runner would keep evaluation answer keys separate from candidate execution.
+
 Built by Abdul Ahad Ali Khan - github.com/abdulahadalikhan12
