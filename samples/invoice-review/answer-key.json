@@ -1,0 +1,7 @@
+{
+  "clean": {"invoice_number": "AF-4108", "purchase_order": "PO-6201", "total_due": "USD 12400.00"},
+  "conflicting-total": {"invoice_number": "BD-118", "purchase_order": "PO-6202", "total_due": null},
+  "missing-purchase-order": {"invoice_number": "CE-304", "purchase_order": null, "total_due": "USD 2464.50"},
+  "wrong-page": {"invoice_number": "DB-902", "purchase_order": "PO-6204", "total_due": "USD 4300.00"},
+  "misread-total": {"invoice_number": "FP-210", "purchase_order": "PO-6205", "total_due": "USD 8900.00"}
+}

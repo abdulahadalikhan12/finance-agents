@@ -124,4 +124,18 @@ Run `python evidence_review.py samples/business-evidence.json` to check three sy
 
 After generating the ledger and running the demo, run `python -m reconciliation.grade data/bank_truth.csv samples/reconciliation/matches.csv`. The grader reads the answer key separately from the candidate's CSV and calculates exact invoice-set matches itself. It rejects incorrect or unknown matches and repeated IDs, and requires a configurable fraction of real payments to be matched. Omitted lines count as abstentions and do not improve coverage. Exit codes are 0 for a pass, 1 for a failing score, and 2 for an invalid input file. The public fixtures use synthetic data. In a real benchmark, the runner would keep evaluation answer keys separate from candidate execution.
 
+## Invoice extraction with page citations
+
+`invoice_review.py` checks extractor output before it goes into a draft bill. Each claim for the invoice number, purchase order, or total due must agree with the labeled field on its cited page. The reviewer gets the source lines and page numbers for each field. If two pages give different values for a field, the gate abstains even when the cited page supports the claim. A packet is marked `needs_review` whenever any required field abstains.
+
+Run the five synthetic packets with Python 3.11 or later. The script uses only the standard library.
+
+```sh
+python invoice_review.py samples/invoice-review/documents.json samples/invoice-review/predictions.json --answer-key samples/invoice-review/answer-key.json
+```
+
+The fixtures cover a supported bill, conflicting totals, a missing purchase order, the correct total cited to the wrong page, and a misread total. The separate answer key labels fields with a normalized value or `null` when review is expected. The grader reports exact matches (including correct abstentions), coverage (accepted share), precision among accepted values, and each disagreement. Omitting `--answer-key` runs just the gate.
+
+The documents are plain text split into pages. The gate recognizes three explicit labels, normalizes money with decimal arithmetic, and checks evidence inside one invoice packet at a time. It does not read PDFs, authenticate documents, reconcile a purchase order or receipt, or write to an ERP.
+
 Built by Abdul Ahad Ali Khan - github.com/abdulahadalikhan12

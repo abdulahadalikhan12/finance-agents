@@ -1,0 +1,21 @@
+{
+  "clean": [
+    "Alder Fabrication\nInvoice No: AF-4108\nPurchase Order: PO-6201\nTotal Due: USD 12,400.00",
+    "Packing List\nMounting plates\nShipped: 80"
+  ],
+  "conflicting-total": [
+    "Bayside Drives\nInvoice No: BD-118\nPurchase Order: PO-6202\nTotal Due: USD 16,000.00",
+    "Bayside Drives\nRevised totals\nTotal Due: USD 15,400.00"
+  ],
+  "missing-purchase-order": [
+    "Copper Elm Electrical\nInvoice No: CE-304\nTotal Due: USD 2,464.50",
+    "Unassigned PO; requested from job coordinator."
+  ],
+  "wrong-page": [
+    "Delta Bench Supply\nInvoice No: DB-902\nPurchase Order: PO-6204\nUnit Price: USD 430.00",
+    "Invoice Totals\nTotal Due: USD 4,300.00"
+  ],
+  "misread-total": [
+    "Fernridge Pumps\nInvoice No: FP-210\nPurchase Order: PO-6205\nTotal Due: USD 8,900.00"
+  ]
+}

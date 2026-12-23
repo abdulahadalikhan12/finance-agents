@@ -1,0 +1,27 @@
+{
+  "clean": {
+    "invoice_number": {"value": "AF-4108", "page": 1},
+    "purchase_order": {"value": "PO-6201", "page": 1},
+    "total_due": {"value": "USD 12400", "page": 1}
+  },
+  "conflicting-total": {
+    "invoice_number": {"value": "BD-118", "page": 1},
+    "purchase_order": {"value": "PO-6202", "page": 1},
+    "total_due": {"value": "USD 16000.00", "page": 1}
+  },
+  "missing-purchase-order": {
+    "invoice_number": {"value": "CE-304", "page": 1},
+    "purchase_order": null,
+    "total_due": {"value": "USD 2464.50", "page": 1}
+  },
+  "wrong-page": {
+    "invoice_number": {"value": "DB-902", "page": 1},
+    "purchase_order": {"value": "PO-6204", "page": 1},
+    "total_due": {"value": "USD 4300.00", "page": 1}
+  },
+  "misread-total": {
+    "invoice_number": {"value": "FP-210", "page": 1},
+    "purchase_order": {"value": "PO-6205", "page": 1},
+    "total_due": {"value": "USD 9800.00", "page": 1}
+  }
+}
